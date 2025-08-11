@@ -1,0 +1,19 @@
+[package]
+name = "dicom-tools"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = [
+  "crates/volume_core",
+  "crates/wasm_bindings"
+]
+
+[dependencies]
+walkdir = "2"
+csv = "1"
+dicom-object = "0.8"
+dicom-dictionary-std = "0.8"
+dicom-transfer-syntax-registry = "0.8"
+image = "0.25.6"
+volume_core = { path = "crates/volume_core" }

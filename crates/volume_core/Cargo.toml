@@ -1,0 +1,14 @@
+[package]
+name = "volume_core"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "volume_core"
+path = "src/lib.rs"
+
+[dependencies]
+walkdir = "2"
+dicom-object = "0.8"
+dicom-dictionary-std = "0.8"
+dicom-transfer-syntax-registry = "0.8"
